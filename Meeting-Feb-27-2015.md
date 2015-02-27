@@ -2,7 +2,14 @@ Questions to TA:
 + Functionality in editting a report
 + Database uniqueness 
   
-
+Priorities : 
++ Database setup 
++ Database queryable and updatable by html
++ Layouts and sequence diagram (keep in mind html default css)
++ Once working revisit layout/sequence
++ Functionality comes first
++ webpage (establish how many pages we need) 
+  
 James:  
 + What I did
 + Some use cases, added milestones
