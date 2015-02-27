@@ -1,3 +1,8 @@
+To TA: 
++ Functionality in editting a report
++ Database uniqueness 
+  
+
 James:  
 + What I did
 + Some use cases, added milestones
