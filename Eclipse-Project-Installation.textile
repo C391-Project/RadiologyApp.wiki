@@ -1,7 +1,5 @@
-1. Git clone the repo
-2. Import Existing Project Into Eclipse
-3. Eclipse > Help > Install New Software using http://download.eclipse.org/releases/indigo
-4. Wait for it to load and select 5 packages under "Web, XML, Java EE and OSGi Enterprise Development":
+1. Eclipse > Help > Install New Software using http://download.eclipse.org/releases/indigo
+2. Wait for it to load and select 5 packages under "Web, XML, Java EE and OSGi Enterprise Development":
 
 - Eclipse Java EE Developer Tools
 - Eclipse Java Web Developer Tools
@@ -9,6 +7,9 @@
 - JST Server Adapters
 - JST Server Adapters Extensions
 
-5. Restart Eclipse
-6. Download Tomcat v6.0 http://tomcat.apache.org/download-60.cgi
-7. In Eclipse > preferences, add Tomcat v6.0 runtime under servers pointing to the unpackaged tomcat download.
+3. Restart Eclipse
+4. Download Tomcat v6.0 http://tomcat.apache.org/download-60.cgi
+5. In Eclipse > preferences, add Tomcat v6.0 runtime under servers pointing to the unpackaged tomcat download.
+6. Git clone the repo
+7. Import Existing Project Into Eclipse
+8. If import errors, go to project > properties > java build path. Click the libraries tab, double click java system library and choose alternate library (whatever is installed).
