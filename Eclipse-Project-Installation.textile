@@ -10,5 +10,5 @@
 - JST Server Adapters Extensions
 
 5. Restart Eclipse
-6. Download Tomcat v6.0
+6. Download Tomcat v6.0 http://tomcat.apache.org/download-60.cgi
 7. In Eclipse > preferences, add Tomcat v6.0 runtime under servers pointing to the unpackaged tomcat download.
