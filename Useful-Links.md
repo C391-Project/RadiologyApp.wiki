@@ -2,6 +2,8 @@
 
 [Simple Query Tool for testing](http://luscar.cs.ualberta.ca:8080/yuan/servlet/SimpleQuery)
 
+[Examples](http://luscar.cs.ualberta.ca:8080/yuan/index.html)
+
 [Creating an Eclipse Project with Tomcat](http://www.srccodes.com/p/article/2/JSP-Hello-World-Program-using-Eclipse-IDE-and-Tomcat-web-server)  
 
 [Types of Radiology tests](http://www.cancer.org/treatment/understandingyourdiagnosis/examsandtestdescriptions/imagingradiologytests/imaging-radiology-tests-types)
