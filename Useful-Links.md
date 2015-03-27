@@ -7,6 +7,15 @@
 [Creating an Eclipse Project with Tomcat](http://www.srccodes.com/p/article/2/JSP-Hello-World-Program-using-Eclipse-IDE-and-Tomcat-web-server)  
 
 [Types of Radiology tests](http://www.cancer.org/treatment/understandingyourdiagnosis/examsandtestdescriptions/imagingradiologytests/imaging-radiology-tests-types)
+
+[OLAP wiki] (http://en.wikipedia.org/wiki/Online_analytical_processing)  
+  
+[some info on OLAP Reports](https://support.office.com/en-in/article/Overview-of-Online-Analytical-Processing-OLAP-15d2cdde-f70b-4277-b009-ed732b75fdd6)  
+  
+[OLAP website](http://olap.com/)  
+  
+[Working with OLAPs] (http://www.intellicus.com/product/documents/manuals/5.2/WorkingWithOLAPReports.pdf)  
+  
   
 **Links to some old projects**  
   (Remember to cite any code that is used or inspired as well retaining any licence stamps) 
