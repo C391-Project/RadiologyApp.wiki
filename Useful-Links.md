@@ -16,6 +16,10 @@
   
 [Working with OLAPs] (http://www.intellicus.com/product/documents/manuals/5.2/WorkingWithOLAPReports.pdf)  
   
+[OLAP CUBE WIKI] (http://en.wikipedia.org/wiki/OLAP_cube)  
+  
+[OLAP / DATA CUBES] (https://apandre.wordpress.com/data/datacube/)  
+  
   
 **Links to some old projects**  
   (Remember to cite any code that is used or inspired as well retaining any licence stamps) 
