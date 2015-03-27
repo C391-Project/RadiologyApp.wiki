@@ -22,6 +22,8 @@
   
 [OLAP example](http://support.sas.com/kb/26/014.html)  
   
+[ORACLE - BUIDLING OLAP DATA CUBES] (http://www.oracle.com/webfolder/technetwork/tutorials/obe/db/12c/r1/olap/olap_cube/buildicubes.htm)  
+    
 **Links to some old projects**  
   (Remember to cite any code that is used or inspired as well retaining any licence stamps) 
 
